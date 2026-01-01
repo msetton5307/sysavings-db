@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Data</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fa;
+            color: #212529;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #007bff;
+        }
+
+        #result-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .deal-card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .deal-image {
+            width: 100%;
+            max-height: 200px;
+            object-fit: contain;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .deal-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .deal-prices {
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            margin-bottom: 10px;
+        }
+
+        .price-new {
+            color: #28a745;
+            font-size: 18px;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .price-crossed {
+            color: #dc3545;
+            text-decoration: line-through;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 16px;
+            margin-top: 10px;
+            margin-right: 10px;
+        }
+
+        .btn-confirm {
+            background-color: #28a745;
+        }
+
+        .btn-edit {
+            background-color: #ffc107;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        p {
+            font-size: 14px;
+            color: #6c757d;
+        }
+
+        textarea {
+            width: 100%;
+            height: 150px;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Confirm Data</h1>
+
+    <!-- Placeholder for displaying the result -->
+    <div id="result-container">
+        {% if result %}
+            <div class="deal-card">
+                {% if result.Image %}
+                    <img class="deal-image" src="{{ result.Image }}" alt="Product Image">
+                {% endif %}
+                <h3 class="deal-title">{{ result.Name }}</h3>
+                <div class="deal-prices">
+                    <p class="price-new">{{ result.Price1 }}</p>
+                    <p class="price-crossed">{{ result.Price2 }}</p>
+                </div>
+                <!-- Add more details as needed -->
+                <div>
+                    <form id="saveForm" method="post" style="display: inline;">
+                        <input type="hidden" name="jsonContent" id="jsonContent" value='{{ result | tojson | safe }}'>
+                        <button class="btn btn-confirm" type="button" onclick="saveJson()">Confirm and Save</button>
+                    </form>
+                    <a class="btn btn-edit" href="/">Go Back</a>
+                </div>
+                <p>Price As Of: {{ result.createdAt }}</p>
+            </div>
+        {% endif %}
+
+    <script>
+        function saveJson() {
+            var jsonContent = document.getElementById('jsonContent').value;
+
+            // Send the JSON content to the server using AJAX with the correct headers.
+            fetch('/save_json', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',  // Set the content type to JSON
+                },
+                body: JSON.stringify({ jsonContent: jsonContent }),
+            })
+            .then(response => response.json())
+            .then(data => {
+                // Handle the response from the server if needed.
+                console.log('Server response:', data);
+            })
+            .catch(error => {
+                console.error('Error:', error);
+            });
+
+            // You can close the JSON editor or perform any other actions.
+            document.getElementById('saveForm').submit();
+        }
+    </script>
+</body>
+
+</html>

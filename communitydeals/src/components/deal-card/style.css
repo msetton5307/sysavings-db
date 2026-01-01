@@ -1,0 +1,89 @@
+.deal-card {
+    position: relative; /* Add this line to make the .deal-card container a positioned ancestor */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 48px; /* Increase the margin-bottom value for more spacing */
+    margin-left: 24px;
+    margin-top: 24px;
+    background-color: #fff;
+    border-radius: 10px;
+  }  
+  @media only screen and (max-width: 638px) {
+    .deal-card {
+        margin-left: 0px;
+    }
+  }
+
+  @media only screen and (max-width: 767px) {
+    .deal-card {
+        margin-bottom: 0px;
+    }
+    .deal-title {
+        font-size: 14px !important;
+      }
+  }
+  .cprice {
+    color: green;
+  }
+  
+  .oprice {
+    color: red;
+    text-decoration: line-through;
+  }
+  
+  .deal-image {
+    /* width: 90%; */
+    height : 200px;
+    object-fit : contain;
+  
+  }
+  
+  .deal-title {
+    font-size: 18px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font-weight: 700;
+    text-align: center;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .deal-prices {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+  
+  .price-crossed {
+    color: red;
+    text-decoration: line-through;
+    margin-right: 8px;
+  }
+  
+  .price-new {
+    color: green;
+  }
+  
+  .btn {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    width: 100px;
+    padding: 8px 0;
+    border-radius: 4px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+  }
+  
+  .btn:hover {
+    background-color: #0056b3;
+    color: white;
+  }
+  

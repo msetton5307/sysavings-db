@@ -1,0 +1,52 @@
+{
+   "Electronics and Technology": {
+      "Televisions": "/assets/categoryimages/televisions.jpg",
+      "Laptops and Computers": "/assets/categoryimages/laptopsandcomputers.jpg",
+      "Smartphones": "/assets/categoryimages/smartphones.jpg",
+      "Cameras": "/assets/categoryimages/cameras.jpg",
+      "Gaming Consoles": "/assets/categoryimages/gamingconsoles.jpg"
+   },
+   "Fashion and Apparel": {
+      "Clothing": "/assets/categoryimages/clothing.jpg",
+      "Shoes": "/assets/categoryimages/shoes.jpg",
+      "Accessories": "/assets/categoryimages/accessories.jpg",
+      "Jewelry": "/assets/categoryimages/jewelry.jpg",
+      "Watches": "/assets/categoryimages/watches.jpg"
+   },
+   "Home and Kitchen": {
+      "Furniture": "/assets/categoryimages/furniture.jpg",
+      "Appliances (refrigerators, washing machines, etc)": "/assets/categoryimages/appliances.jpg",
+      "Cookware and Kitchenware": "/assets/categoryimages/cookwareandkitchenware.jpg",
+      "Home Decor": "/assets/categoryimages/homedecor.jpg",
+      "Bedding and Bath": "/assets/categoryimages/beddingandbath.jpg"
+   },
+   "Beauty and Personal Care": {
+      "Skincare": "/assets/categoryimages/skincare.jpg",
+      "Makeup": "/assets/categoryimages/makeup.jpg",
+      "Haircare": "/assets/categoryimages/haircare.jpg",
+      "Fragrances": "/assets/categoryimages/fragrances.jpg",
+      "Personal Care Appliances": "/assets/categoryimages/personalcareappliances.jpg"
+   },
+   "Sports and Fitness": {
+      "Exercise Equipment": "/assets/categoryimages/exerciseequipment.jpg",
+      "Sports Apparel": "/assets/categoryimages/sportsapparel.jpg",
+      "Athletic Shoes": "/assets/categoryimages/athleticshoes.jpg",
+      "Outdoor Gear": "/assets/categoryimages/outdoorgear.jpg",
+      "Fitness Trackers": "/assets/categoryimages/fitnesstrackers.jpg"
+   },
+   "Books, Music, and Media": {
+      "Books": "/assets/categoryimages/books.jpg",
+      "Music": "/assets/categoryimages/music.jpg",
+      "Movies and TV Shows": "/assets/categoryimages/moviesandtvshows.jpg",
+      "Video Games": "/assets/categoryimages/videogames.jpg",
+      "E-Books and Audiobooks": "/assets/categoryimages/ebookandaudiobook.jpg"
+   },
+   "Categories for Woot.com": {
+      "Computers": "/assets/categoryimages/laptopsandcomputers.jpg",
+      "Electronics": "/assets/categoryimages/electronics.jpg",
+      "Grosary & Household": "/assets/categoryimages/grosaryandhousehold.jpg",
+      "Home & Kitchen": "/assets/categoryimages/homeandkitchen.jpg",
+      "Sports & Outdoors": "/assets/categoryimages/sportsandoutdoors.jpg",
+      "Tools & Garden": "/assets/categoryimages/toolsandgarden.jpg"
+   }
+}

@@ -1,0 +1,102 @@
+####################################
+# SECRETS
+####################################
+.env
+.env.*
+!.env.example
+
+####################################
+# OS / EDITOR
+####################################
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
+
+####################################
+# LOGS / RUNTIME OUTPUT
+####################################
+*.log
+nohup.out
+output.log
+
+####################################
+# NODE / NEXT / FRONTEND
+####################################
+node_modules/
+**/node_modules/
+.next/
+dist/
+build/
+out/
+.cache/
+
+####################################
+# PYTHON / FLASK (admin apps)
+####################################
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+####################################
+# GENERATED DATA / SCRAPES
+####################################
+backend/dealsdata/
+backend/Manual_Bot/**/Amazon*.json
+backend/Manual_Bot/**/BestBuy*.json
+backend/Manual_Bot/**/Woot*.json
+
+communitydeals/admin/**/Amazon*.json
+communitydeals/admin/**/BestBuy*.json
+communitydeals/admin/**/Woot*.json
+
+####################################
+# USER / FORM DATA
+####################################
+communitydeals/form-submissions.csv
+
+####################################
+# DUPLICATES / BACKUPS
+####################################
+*.bak
+*.bk
+* copy.*
+* (*).py
+* (*).html
+####################################
+# ARCHIVES / BACKUPS
+####################################
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+# Tree exports / scratch
+project-tree.txt
+structure.txt
+
+# Timestamped duplicates
+* (????.??.??, *).js
+
+# Manual_Bot generated JSON dumps
+backend/Manual_Bot/Amazon/*.json
+backend/Manual_Bot/BestBuy/*.json
+backend/Manual_Bot/Woot/*.json
+
+# (Optional) ignore ALL json dumps under dealsdata if they’re generated
+backend/dealsdata/**/*.json
+
+# TEMP: files with hardcoded secrets (not tracked)
+Manual.py
+backend/#paapi.js
+backend/Manual_Bot/app.py
+backend/dealsdata/AmazonOffers-TelegramBot/telegrambot.py
+backend/dealsdata/final.py
+backend/twillio.js
+

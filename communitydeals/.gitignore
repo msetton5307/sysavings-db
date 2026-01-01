@@ -1,0 +1,35 @@
+# Node / Next
+node_modules/
+.next/
+out/
+dist/
+coverage/
+npm-debug.log*
+yarn-*.log*
+pnpm-debug.log*
+
+# Env & system
+.env*
+.DS_Store
+*.log
+logs/
+
+# Archives & big blobs
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.xz
+*.7z
+
+# CSV exports / data
+form-submissions.csv
+
+# Other apps not part of this repo
+admin/
+AdminPanel/
+walmart/
+general/
+
+# Block executables (keep JSONs and other data)
+*.exe
